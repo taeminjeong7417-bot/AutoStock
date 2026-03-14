@@ -1,0 +1,9 @@
+app_name: news-alpha
+env: dev
+log_level: INFO
+news_api_base_url: https://example-news-provider.local
+symbols:
+  - AAPL
+  - MSFT
+lookback_hours: 24
+prediction_horizon_minutes: 60

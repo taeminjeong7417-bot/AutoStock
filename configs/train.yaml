@@ -1,0 +1,22 @@
+data_path: artifacts/features/training_table.parquet
+output_dir: artifacts/models
+timestamp_col: timestamp
+direction_target: direction
+magnitude_target: signed_magnitude_1m_bp
+numeric_features_path: artifacts/features/numeric_features.json
+categorical_features_path: artifacts/features/categorical_features.json
+embedding_features_path: artifacts/features/embedding_features.json
+train_fraction: 0.7
+valid_fraction: 0.15
+confidence_bucket_size: 0.1
+enable_optuna: false
+optuna_trials: 20
+random_seed: 42
+classification_params:
+  iterations: 600
+  learning_rate: 0.05
+  depth: 6
+regression_params:
+  iterations: 800
+  learning_rate: 0.05
+  depth: 6
